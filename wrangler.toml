@@ -5,4 +5,4 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "naoesquece-ofertas-db"
-database_id = "PREENCHER_APOS_CRIAR_NO_CLOUDFLARE"
+database_id = "73f8fd16-1b77-45d4-b942-1625dc712294"
