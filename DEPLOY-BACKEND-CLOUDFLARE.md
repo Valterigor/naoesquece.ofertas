@@ -7,9 +7,9 @@ O código agora contém uma API pública e uma API administrativa para salvar pr
 1. Crie um banco D1 chamado `naoesquece-ofertas-db`.
 2. Copie o ID do banco para `wrangler.toml`, substituindo `PREENCHER_APOS_CRIAR_NO_CLOUDFLARE`.
 3. Execute a migração `migrations/0001_products.sql` no D1.
-4. Em **Settings > Variables and Secrets**, crie o segredo `ADMIN_TOKEN` com um valor longo e aleatório.
+4. Em **Settings > Variables and Secrets**, crie os segredos `ADMIN_PASSWORD` e `ADMIN_SESSION_SECRET`, ambos longos e aleatórios. `ADMIN_SESSION_SECRET` nunca deve ser compartilhado.
 5. Faça commit e push dessas alterações.
 
 Após o deploy, o endpoint público será `/api/products` e o endpoint de publicação será `/api/admin/products`. A publicação exige `Authorization: Bearer <ADMIN_TOKEN>`.
 
-Enquanto o D1 e `ADMIN_TOKEN` não estiverem configurados, a API retorna erro 503/401 por segurança; ela não finge persistência.
+O painel ficará disponível em `/admin.html`, mas redirecionará visitantes não autenticados para `/login.html`. Enquanto o D1 e os segredos não estiverem configurados, a API retorna erro 503/401 por segurança; ela não finge persistência.
