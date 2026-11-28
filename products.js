@@ -1,9 +1,10 @@
 const PRODUCTS = [{
   id: 'escova-secadora-britania-bec07',
-  name: 'Escova Secadora Britânia BEC07 Soft Cerâmica 1300W Rosa',
+  name: 'Escova Secadora Britânia 4 em 1 Cerâmica 1300W BES26SR Bivolt',
   category: 'Beleza',
-  price: 'Consultar preço',
-  description: 'Modelo Soft Cerâmica, rosa. Confira a oferta e as condições atuais no Mercado Livre.',
+  price: 'R$ 92,90',
+  description: 'Escova secadora 4 em 1 para sua rotina de beleza. Confira a oferta e as condições atuais no Mercado Livre.',
+  image: 'img/escova-inicial.webp',
   url: 'https://meli.la/1q9gxvf'
 },
 { id:'meli-1tQgZeK',name:'Kit Elseve Collagen Lifter Máscara 300g + Óleo 100ml',category:'Beleza',price:'R$ 95,99',description:'Kit de cuidados para os cabelos. Confira a oferta e as condições atuais no Mercado Livre.',url:'https://meli.la/1tQgZeK',image:'img/elseve.webp',status:'published' },
