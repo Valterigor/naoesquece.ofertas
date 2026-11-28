@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+const bannerScript=document.createElement('script');bannerScript.src='banners.js';document.head.append(bannerScript);document.addEventListener('DOMContentLoaded', () => {
   const items = [...(typeof PRODUCTS === 'undefined' ? [] : PRODUCTS), ...(typeof DRAFT_PRODUCTS === 'undefined' ? [] : DRAFT_PRODUCTS), ...JSON.parse(localStorage.getItem('nao-esquece-products') || '[]')];
   const update = () => document.querySelectorAll('#products .card').forEach(card => {
     if (card.querySelector('[data-product-price]')) return;
