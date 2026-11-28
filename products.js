@@ -4,7 +4,13 @@ const PRODUCTS = [{
   category: 'Beleza',
   description: 'Modelo Soft Cerâmica, rosa. Confira as especificações e condições no anúncio.',
   url: 'https://meli.la/1q9gxvf'
-}];
+},
+{ id:'meli-1tQgZeK',name:'Kit Elseve Collagen Lifter Máscara 300g + Óleo 100ml',category:'Beleza',description:'Kit com máscara Collagen Lifter 300g e óleo 100ml.',url:'https://meli.la/1tQgZeK',image:'img/elseve.webp',status:'published' },
+{ id:'meli-32NvgJe',name:'Creme Multirreparador Cicaplast Baume B5 40ml La Roche-Posay',category:'Beleza',description:'Creme multirreparador Cicaplast Baume B5 de 40ml.',url:'https://meli.la/32NvgJe',image:'img/cicaplast.webp',status:'published' },
+{ id:'meli-1dXxrAT',name:'Escova secadora/alisadora Britânia BEC07R Soft rosa-claro 127/220V',category:'Beleza',description:'Escova secadora e alisadora Britânia BEC07R Soft, bivolt.',url:'https://meli.la/1dXxrAT',image:'img/escova.webp',status:'published' },
+{ id:'meli-1aAufN1',name:'Philips OneBlade Aparador e Barbeador Elétrico 5 em 1 QP1425/10',category:'Beleza',description:'Aparador e barbeador OneBlade, uso seco e molhado, sem fio, bivolt.',url:'https://meli.la/1aAufN1',image:'img/oneblade.webp',status:'published' },
+{ id:'meli-2tM51xD',name:'O Boticário Liz Flora Desodorante Colônia 100ml',category:'Beleza',description:'Desodorante colônia Liz Flora de 100ml.',url:'https://meli.la/2tM51xD',image:'img/liz.webp',status:'published' }
+];
 
 // Links recebidos para revisão no painel. Não publicar sem confirmar os dados do anúncio.
 const DRAFT_PRODUCTS = [
