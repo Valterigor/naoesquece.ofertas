@@ -1,0 +1,8 @@
+name = "naoesquece-ofertas"
+compatibility_date = "2026-11-28"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "naoesquece-ofertas-db"
+database_id = "PREENCHER_APOS_CRIAR_NO_CLOUDFLARE"
