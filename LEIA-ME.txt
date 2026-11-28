@@ -1,0 +1,21 @@
+NÃO ESQUECE OFERTAS — PRIMEIRA BASE
+
+Abra index.html no navegador para testar a vitrine.
+
+Implementado nesta etapa:
+- interface responsiva mobile-first em português brasileiro;
+- design system visual inicial da marca;
+- pesquisa por nome, categoria e descrição;
+- categorias derivadas dos produtos cadastrados;
+- favoritos locais no navegador;
+- link de afiliado preservado com rel="sponsored";
+- transparência sobre afiliados e confirmação de preço no marketplace;
+- navegação móvel e suporte básico a teclado/foco.
+
+Produto inicial: mantido sem preço, desconto ou disponibilidade inventados.
+
+Foi adicionada uma primeira tela de cadastro por link em admin.html. Ela valida links do Mercado Livre/meli.la, salva produtos como rascunhos no localStorage e os exibe na vitrine deste navegador. Esta é uma etapa local de protótipo: ainda não substitui autenticação real nem banco D1 compartilhado entre dispositivos.
+
+Próxima etapa do prompt: estruturar Cloudflare Pages Functions, D1 e autenticação administrativa real.
+
+Para cadastrar outro produto temporariamente, edite products.js mantendo id, name, category, description e url. A publicação em produção deve validar o link e os dados na plataforma parceira.
